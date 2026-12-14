@@ -1,0 +1,15 @@
+E:\b26-171-1\fka\Lab4\Part2\bin\Debug\net10.0\Part2.exe
+E:\b26-171-1\fka\Lab4\Part2\bin\Debug\net10.0\Part2.deps.json
+E:\b26-171-1\fka\Lab4\Part2\bin\Debug\net10.0\Part2.runtimeconfig.json
+E:\b26-171-1\fka\Lab4\Part2\bin\Debug\net10.0\Part2.dll
+E:\b26-171-1\fka\Lab4\Part2\bin\Debug\net10.0\Part2.pdb
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\Part2.GeneratedMSBuildEditorConfig.editorconfig
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\Part2.AssemblyInfoInputs.cache
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\Part2.AssemblyInfo.cs
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\Part2.csproj.CoreCompileInputs.cache
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\Part2.dll
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\refint\Part2.dll
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\Part2.pdb
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\Part2.genruntimeconfig.cache
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\ref\Part2.dll
+E:\b26-171-1\fka\Lab4\Part2\obj\Debug\net10.0\Part2.csproj.Up2Date
