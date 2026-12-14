@@ -54,13 +54,7 @@ do
             // короткие слова (короткое слово – это слово с наименьшим количеством символов).
             Console.Write("Введите строку: ");
             string str = Console.ReadLine();
-            if (ShortestWordsAreEqual(str))
-            {
-                Console.WriteLine("Самые короткие слова совпадают");
-            } else
-            {
-                Console.WriteLine("Самые короткие слова не совпадают");
-            }
+            ShortestWordsAreEqual(str);
             break;
         case "0":
             Console.WriteLine("Выхожу из программы");
@@ -241,12 +235,13 @@ int FindFirstNonPositiveRow(double[,] matrix)
     return -1;
 }
 
-bool ShortestWordsAreEqual(string s)
+void ShortestWordsAreEqual(string s)
 {
     string[] arr = s.Split(" ");
     int min = int.MaxValue;
     string shortest = "";
     bool res = true;
+    int shortestWordCount = 0;
     foreach (string c in arr)
     {
         if (c.Length < min)
@@ -254,13 +249,25 @@ bool ShortestWordsAreEqual(string s)
             min = c.Length;
             shortest = c;
             res = true;
-        }
-        if (c.Length == min && res)
+            shortestWordCount = 1;
+        } else if (c.Length == min && res)
         {
             res = c == shortest;
+            shortestWordCount += 1;
         }
     }
-    return res;
+    if (shortestWordCount == 1)
+    {
+        Console.WriteLine("В тексте только одно слово с наименьшей длиной");
+    }
+    else if (res)
+    {
+        Console.WriteLine("Самые короткие слова совпадают");
+    }
+    else
+    {
+        Console.WriteLine("Самые короткие слова не совпадают");
+    }
 }
 
 void PrintArray(double[] array)
